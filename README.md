@@ -4,7 +4,7 @@
 
 ### A curated, auto-updating directory of great GitHub repositories — no forks, just links.
 
-![Repositories](https://img.shields.io/badge/Repositories-11-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-3-informational?style=flat-square) ![Last%20Updated](https://img.shields.io/badge/Last%20Updated-2026--12--07-success?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+![Repositories](https://img.shields.io/badge/Repositories-12-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-3-informational?style=flat-square) ![Last%20Updated](https://img.shields.io/badge/Last%20Updated-2026--12--07-success?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 
 **No forks. No clutter. Just a clean, always-current map of great repos.**
 
@@ -16,7 +16,7 @@
 
 ## 📚 Categories
 
-- 🤖 [AI & Machine Learning](#ai--machine-learning) `4`
+- 🤖 [AI & Machine Learning](#ai--machine-learning) `5`
 - 🌐 [Web Development](#web-development) `4`
 - 📦 [Other Resources](#other-resources) `3`
 
@@ -24,7 +24,8 @@
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 120,158 | 20,040 | TypeScript | 2026-12-07 |
+| [**morluto/rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   D... | 492,179 | 118,731 | TypeScript | 2026-12-07 |
+| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 120,159 | 20,040 | TypeScript | 2026-12-07 |
 | [**aishwaryanr/awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | A one stop repository for generative AI research updates, interview resources, notebooks and much more! | 30,536 | 6,120 | HTML | 2026-11-02 |
 | [**goodnight000/api-anything**](https://github.com/goodnight000/api-anything) | Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when th... | 4,306 | 556 | TypeScript | 2026-12-07 |
 | [**menaceXnadin/nepse-historical-market-data-csv**](https://github.com/menaceXnadin/nepse-historical-market-data-csv) | This repo contains Historical Data of NEPSE in csv format which you can use it for Data Analysis ,Training... | 6 | 3 | Python | 2026-12-04 |
