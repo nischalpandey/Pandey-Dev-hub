@@ -24,19 +24,19 @@
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**morluto/rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   D... | 500,655 | 120,062 | TypeScript | 2026-12-16 |
-| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 122,206 | 20,424 | TypeScript | 2026-12-16 |
-| [**aishwaryanr/awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | A one stop repository for generative AI research updates, interview resources, notebooks and much more! | 30,645 | 6,131 | HTML | 2026-11-02 |
-| [**goodnight000/api-anything**](https://github.com/goodnight000/api-anything) | Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when th... | 4,481 | 577 | TypeScript | 2026-12-16 |
-| [**menaceXnadin/nepse-historical-market-data-csv**](https://github.com/menaceXnadin/nepse-historical-market-data-csv) | This repo contains Historical Data of NEPSE in csv format which you can use it for Data Analysis ,Training... | 6 | 3 | Python | 2026-12-15 |
+| [**morluto/rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   D... | 501,556 | 120,211 | TypeScript | 2026-12-16 |
+| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 122,359 | 20,447 | TypeScript | 2026-12-16 |
+| [**aishwaryanr/awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | A one stop repository for generative AI research updates, interview resources, notebooks and much more! | 30,654 | 6,133 | HTML | 2026-11-02 |
+| [**goodnight000/api-anything**](https://github.com/goodnight000/api-anything) | Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when th... | 4,491 | 583 | TypeScript | 2026-12-16 |
+| [**menaceXnadin/nepse-historical-market-data-csv**](https://github.com/menaceXnadin/nepse-historical-market-data-csv) | This repo contains Historical Data of NEPSE in csv format which you can use it for Data Analysis ,Training... | 6 | 3 | Python | 2026-12-16 |
 
 
 ## 🌐 Web Development
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**modelcontextprotocol/servers**](https://github.com/modelcontextprotocol/servers) | Model Context Protocol Reference Servers | 92,922 | 12,082 | TypeScript | 2026-12-13 |
-| [**yarsa/nepal-compliance**](https://github.com/yarsa/nepal-compliance) | Open source ERP for Nepal with HR, Payroll & Accounting compliance, based on ERPNext by Frappe Technologies. | 184 | 93 | Python | 2026-12-15 |
+| [**modelcontextprotocol/servers**](https://github.com/modelcontextprotocol/servers) | Model Context Protocol Reference Servers | 92,935 | 12,084 | TypeScript | 2026-12-13 |
+| [**yarsa/nepal-compliance**](https://github.com/yarsa/nepal-compliance) | Open source ERP for Nepal with HR, Payroll & Accounting compliance, based on ERPNext by Frappe Technologies. | 184 | 93 | Python | 2026-12-16 |
 | [**kubowania/ecommerce-chat-helper**](https://github.com/kubowania/ecommerce-chat-helper) | Building an AI-Powered E-commerce Chat Assistant with MongoDB | 79 | 35 | TypeScript | 2025-07-10 |
 | [**sparshrestha/tech-in-nepal**](https://github.com/sparshrestha/tech-in-nepal) | List of tech in Nepal: startups, companies and entrepreneurship from Nepal in Technology. | 23 | 5 | JavaScript | 2026-12-13 |
 
@@ -45,8 +45,8 @@
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | 569,387 | 53,119 | Markdown | 2026-11-19 |
-| [**speedyapply/2027-SWE-College-Jobs**](https://github.com/speedyapply/2027-SWE-College-Jobs) | 2027 SWE internship & new graduate job list updated daily | 9,723 | 444 | N/A | 2026-12-15 |
+| [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | 569,529 | 53,137 | Markdown | 2026-11-19 |
+| [**speedyapply/2027-SWE-College-Jobs**](https://github.com/speedyapply/2027-SWE-College-Jobs) | 2027 SWE internship & new graduate job list updated daily | 9,726 | 444 | N/A | 2026-12-16 |
 | [**aslam-Hossain-YT/Camera-Surveillance-Car-using-ESP32**](https://github.com/aslam-Hossain-YT/Camera-Surveillance-Car-using-ESP32) | No description provided. | 14 | 8 | C++ | 2024-08-07 |
 
 ---
