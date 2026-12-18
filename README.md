@@ -4,7 +4,7 @@
 
 ### A curated, auto-updating directory of great GitHub repositories — no forks, just links.
 
-![Repositories](https://img.shields.io/badge/Repositories-12-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-3-informational?style=flat-square) ![Last%20Updated](https://img.shields.io/badge/Last%20Updated-2026--12--17-success?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+![Repositories](https://img.shields.io/badge/Repositories-12-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-3-informational?style=flat-square) ![Last%20Updated](https://img.shields.io/badge/Last%20Updated-2026--12--18-success?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 
 **No forks. No clutter. Just a clean, always-current map of great repos.**
 
@@ -24,19 +24,19 @@
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**morluto/rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   D... | 502,412 | 120,330 | TypeScript | 2026-12-17 |
-| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 122,576 | 20,477 | TypeScript | 2026-12-17 |
-| [**aishwaryanr/awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | A one stop repository for generative AI research updates, interview resources, notebooks and much more! | 30,661 | 6,133 | HTML | 2026-11-02 |
-| [**goodnight000/api-anything**](https://github.com/goodnight000/api-anything) | Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when th... | 4,503 | 589 | TypeScript | 2026-12-17 |
-| [**menaceXnadin/nepse-historical-market-data-csv**](https://github.com/menaceXnadin/nepse-historical-market-data-csv) | This repo contains Historical Data of NEPSE in csv format which you can use it for Data Analysis ,Training... | 6 | 3 | Python | 2026-12-16 |
+| [**morluto/rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   D... | 503,514 | 120,494 | TypeScript | 2026-12-18 |
+| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 122,812 | 20,522 | TypeScript | 2026-12-18 |
+| [**aishwaryanr/awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | A one stop repository for generative AI research updates, interview resources, notebooks and much more! | 30,671 | 6,134 | HTML | 2026-11-02 |
+| [**goodnight000/api-anything**](https://github.com/goodnight000/api-anything) | Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when th... | 4,526 | 593 | TypeScript | 2026-12-18 |
+| [**menaceXnadin/nepse-historical-market-data-csv**](https://github.com/menaceXnadin/nepse-historical-market-data-csv) | This repo contains Historical Data of NEPSE in csv format which you can use it for Data Analysis ,Training... | 6 | 3 | Python | 2026-12-17 |
 
 
 ## 🌐 Web Development
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**modelcontextprotocol/servers**](https://github.com/modelcontextprotocol/servers) | Model Context Protocol Reference Servers | 92,959 | 12,084 | TypeScript | 2026-12-13 |
-| [**yarsa/nepal-compliance**](https://github.com/yarsa/nepal-compliance) | Open source ERP for Nepal with HR, Payroll & Accounting compliance, based on ERPNext by Frappe Technologies. | 184 | 93 | Python | 2026-12-17 |
+| [**modelcontextprotocol/servers**](https://github.com/modelcontextprotocol/servers) | Model Context Protocol Reference Servers | 92,991 | 12,089 | TypeScript | 2026-12-18 |
+| [**yarsa/nepal-compliance**](https://github.com/yarsa/nepal-compliance) | Open source ERP for Nepal with HR, Payroll & Accounting compliance, based on ERPNext by Frappe Technologies. | 186 | 94 | Python | 2026-12-18 |
 | [**kubowania/ecommerce-chat-helper**](https://github.com/kubowania/ecommerce-chat-helper) | Building an AI-Powered E-commerce Chat Assistant with MongoDB | 79 | 35 | TypeScript | 2025-07-10 |
 | [**sparshrestha/tech-in-nepal**](https://github.com/sparshrestha/tech-in-nepal) | List of tech in Nepal: startups, companies and entrepreneurship from Nepal in Technology. | 23 | 5 | JavaScript | 2026-12-13 |
 
@@ -45,8 +45,8 @@
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | 569,683 | 53,150 | Markdown | 2026-11-19 |
-| [**speedyapply/2027-SWE-College-Jobs**](https://github.com/speedyapply/2027-SWE-College-Jobs) | 2027 SWE internship & new graduate job list updated daily | 9,729 | 444 | N/A | 2026-12-16 |
+| [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | 569,864 | 53,149 | Markdown | 2026-11-19 |
+| [**speedyapply/2027-SWE-College-Jobs**](https://github.com/speedyapply/2027-SWE-College-Jobs) | 2027 SWE internship & new graduate job list updated daily | 9,733 | 445 | N/A | 2026-12-17 |
 | [**aslam-Hossain-YT/Camera-Surveillance-Car-using-ESP32**](https://github.com/aslam-Hossain-YT/Camera-Surveillance-Car-using-ESP32) | No description provided. | 14 | 8 | C++ | 2024-08-07 |
 
 ---
@@ -71,5 +71,5 @@ Found a great repo that's missing? Open an [Add Repository issue](../../issues/n
 ---
 
 <div align="center">
-<sub>Last generated on 2026-12-17 • Powered by GitHub Actions</sub>
+<sub>Last generated on 2026-12-18 • Powered by GitHub Actions</sub>
 </div>
