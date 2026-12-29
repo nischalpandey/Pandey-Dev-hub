@@ -4,7 +4,7 @@
 
 ### A curated, auto-updating directory of great GitHub repositories — no forks, just links.
 
-![Repositories](https://img.shields.io/badge/Repositories-13-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-3-informational?style=flat-square) ![Last%20Updated](https://img.shields.io/badge/Last%20Updated-2026--12--28-success?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+![Repositories](https://img.shields.io/badge/Repositories-13-blue?style=flat-square) ![Categories](https://img.shields.io/badge/Categories-3-informational?style=flat-square) ![Last%20Updated](https://img.shields.io/badge/Last%20Updated-2026--12--29-success?style=flat-square) ![PRs](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
 
 **No forks. No clutter. Just a clean, always-current map of great repos.**
 
@@ -17,37 +17,37 @@
 ## 📚 Categories
 
 - 🤖 [AI & Machine Learning](#ai--machine-learning) `5`
-- 🌐 [Web Development](#web-development) `5`
-- 📦 [Other Resources](#other-resources) `3`
+- 🌐 [Web Development](#web-development) `4`
+- 📦 [Other Resources](#other-resources) `4`
 
 ## 🤖 AI & Machine Learning
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**morluto/rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   D... | 513,716 | 121,774 | TypeScript | 2026-12-28 |
-| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 124,959 | 20,843 | TypeScript | 2026-12-28 |
-| [**aishwaryanr/awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | A one stop repository for generative AI research updates, interview resources, notebooks and much more! | 30,781 | 6,156 | HTML | 2026-12-20 |
-| [**goodnight000/api-anything**](https://github.com/goodnight000/api-anything) | Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when th... | 4,763 | 626 | TypeScript | 2026-12-28 |
-| [**menaceXnadin/nepse-historical-market-data-csv**](https://github.com/menaceXnadin/nepse-historical-market-data-csv) | This repo contains Historical Data of NEPSE in csv format which you can use it for Data Analysis ,Training... | 7 | 3 | Python | 2026-12-25 |
+| [**morluto/rea**](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   D... | 515,158 | 121,961 | TypeScript | 2026-12-29 |
+| [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 125,160 | 20,859 | TypeScript | 2026-12-29 |
+| [**aishwaryanr/awesome-generative-ai-guide**](https://github.com/aishwaryanr/awesome-generative-ai-guide) | A one stop repository for generative AI research updates, interview resources, notebooks and much more! | 30,798 | 6,162 | HTML | 2026-12-20 |
+| [**goodnight000/api-anything**](https://github.com/goodnight000/api-anything) | Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when th... | 4,781 | 629 | TypeScript | 2026-12-28 |
+| [**menaceXnadin/nepse-historical-market-data-csv**](https://github.com/menaceXnadin/nepse-historical-market-data-csv) | This repo contains Historical Data of NEPSE in csv format which you can use it for Data Analysis ,Training... | 7 | 3 | Python | 2026-12-28 |
 
 
 ## 🌐 Web Development
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**modelcontextprotocol/servers**](https://github.com/modelcontextprotocol/servers) | Model Context Protocol Reference Servers | 93,268 | 12,105 | TypeScript | 2026-12-26 |
-| [**yarsa/nepal-compliance**](https://github.com/yarsa/nepal-compliance) | Open source ERP for Nepal with HR, Payroll & Accounting compliance, based on ERPNext by Frappe Technologies. | 187 | 96 | Python | 2026-12-28 |
+| [**modelcontextprotocol/servers**](https://github.com/modelcontextprotocol/servers) | Model Context Protocol Reference Servers | 93,286 | 12,112 | TypeScript | 2026-12-26 |
 | [**kubowania/ecommerce-chat-helper**](https://github.com/kubowania/ecommerce-chat-helper) | Building an AI-Powered E-commerce Chat Assistant with MongoDB | 79 | 35 | TypeScript | 2025-07-10 |
-| [**sparshrestha/tech-in-nepal**](https://github.com/sparshrestha/tech-in-nepal) | List of tech in Nepal: startups, companies and entrepreneurship from Nepal in Technology. | 23 | 5 | JavaScript | 2026-12-27 |
-| [**ThamaraiselvanS2005/prism**](https://github.com/ThamaraiselvanS2005/prism) | Local accessibility and localization testing with Playwright and axe-core. Find clipped translations at 200... | 0 | 15 | JavaScript | 2026-12-28 |
+| [**sparshrestha/tech-in-nepal**](https://github.com/sparshrestha/tech-in-nepal) | List of tech in Nepal: startups, companies and entrepreneurship from Nepal in Technology. | 23 | 5 | JavaScript | 2026-12-29 |
+| [**ThamaraiselvanS2005/prism**](https://github.com/ThamaraiselvanS2005/prism) | Local accessibility and localization testing with Playwright and axe-core. Find clipped translations at 200... | 0 | 17 | JavaScript | 2026-12-29 |
 
 
 ## 📦 Other Resources
 
 | Repository | Description | ⭐ Stars | 🍴 Forks | Language | Updated |
 |---|---|---|---|---|---|
-| [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | 571,747 | 53,270 | Markdown | 2026-12-22 |
-| [**speedyapply/2027-SWE-College-Jobs**](https://github.com/speedyapply/2027-SWE-College-Jobs) | 2027 SWE internship & new graduate job list updated daily | 9,768 | 447 | N/A | 2026-12-27 |
+| [**codecrafters-io/build-your-own-x**](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | 572,002 | 53,288 | Markdown | 2026-12-29 |
+| [**speedyapply/2027-SWE-College-Jobs**](https://github.com/speedyapply/2027-SWE-College-Jobs) | 2027 SWE internship & new graduate job list updated daily | 9,775 | 448 | N/A | 2026-12-28 |
+| [**yarsa/nepal-compliance**](https://github.com/yarsa/nepal-compliance) | Open source ERP for Nepal with HR, Payroll & Accounting compliance, based on ERPNext by Frappe Technologies. | 187 | 96 | Python | 2026-12-29 |
 | [**aslam-Hossain-YT/Camera-Surveillance-Car-using-ESP32**](https://github.com/aslam-Hossain-YT/Camera-Surveillance-Car-using-ESP32) | No description provided. | 14 | 8 | C++ | 2024-08-07 |
 
 ---
@@ -72,5 +72,5 @@ Found a great repo that's missing? Open an [Add Repository issue](../../issues/n
 ---
 
 <div align="center">
-<sub>Last generated on 2026-12-28 • Powered by GitHub Actions</sub>
+<sub>Last generated on 2026-12-29 • Powered by GitHub Actions</sub>
 </div>
